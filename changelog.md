@@ -1,3 +1,9 @@
+# v1.5.1
+
+* Port to GD 2.2091 / Geode 6 (experimental)
+* Physics Bypass, Precision Fix and the ship rotation fix are kept, with addresses updated for 2.2091
+* Updated the level complete screen patch for 2.2091
+
 # v1.5.0
 
 * Port to GD 2.2081

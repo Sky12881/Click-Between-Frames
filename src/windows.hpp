@@ -1,6 +1,8 @@
 #pragma once
 
 #include <Geode/Geode.hpp>
+#include <windows.h>
+#include <xinput.h>
 #include "linuxeventcodes.hpp"
 
 enum DeviceType : int8_t {
